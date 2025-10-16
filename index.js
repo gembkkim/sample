@@ -12,7 +12,7 @@ app.use(
 );
 
 app.get("/", (req, res) => {
-  res.send("동물소리 API");
+  res.send("동물소리 벡엔드 서버 입니다.");
 });
 
 app.get("/sound/:name", (req, res) => {
